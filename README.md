@@ -36,7 +36,7 @@ This project is part of CSE 360 at Arizona State University, implementing a peer
 ## Getting Started
 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/CSE360-Phase-4.git
+git clone https://github.com/Americana808/role-based-qa-platform.git
 ```
 
 2. Set up your development environment:
@@ -62,8 +62,8 @@ Detailed documentation is available in the following formats:
 - Class index in `allclasses-index.html`
 
 ## Contributors
-- [Your Name]
-- [Team Member Names]
+- Marco Portillo
+- Anubhav Adhikari, Suhaib Siddiqui, Ilkin Mirzayev
 
 ## Course Information
 - Course: CSE 360
