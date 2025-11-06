@@ -63,9 +63,6 @@ Detailed documentation is available in the following formats:
 
 ## Contributors
 - Marco Portillo
-- Anubhav Adhikari, Suhaib Siddiqui, Ilkin Mirzayev
-
-## Course Information
-- Course: CSE 360
-- Semester: Spring 2025
-- Institution: Arizona State University
+- Anubhav Adhikari
+- Suhaib Siddiqui
+- Ilkin Mirzayev
